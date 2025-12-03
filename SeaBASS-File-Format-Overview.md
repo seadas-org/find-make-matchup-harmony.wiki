@@ -1,6 +1,4 @@
-That's a great request! The **SeaBASS file format** is central to the NASA OBPG find and make matchup workflow, as it's the standard for storing and sharing the in-situ (field) ocean bio-optical data.
 
-## 🐠 SeaBASS File Format Overview
 
 **SeaBASS** stands for **SeaWiFS Bio-optical Archive and Storage System**. It's not just an archive; it defines a **simple, self-describing ASCII (text)** file format used by researchers worldwide to submit their ocean color ground-truth measurements to NASA.
 

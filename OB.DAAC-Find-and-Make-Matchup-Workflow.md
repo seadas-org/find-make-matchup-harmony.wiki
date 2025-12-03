@@ -24,5 +24,3 @@ This step performs the actual extraction and collocation of the satellite and in
 * **Output:** The original SeaBASS file is modified to include the **matched-up satellite variables** as additional fields/columns, along with relevant metadata, allowing for statistical analysis like **Bland-Altman or scatter plots** for validation.
 
 These tools are crucial for validating the quality of the satellite-derived ocean color products by comparing them against reliable field measurements collected and stored in the **SeaBASS** repository.
-
-Would you like to know more about the **SeaBASS file format** or the **match-up exclusion criteria**?
